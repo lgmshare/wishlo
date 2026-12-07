@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wishlo — Notepad, Sticky Notes &amp; Checklists</title>
+<meta name="description" content="Wishlo is a feature-rich note-taking app for Android: notes, to-do lists, shopping lists, reminders, color notes, calendar, password lock, widgets and cloud backup.">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0a0a0a" media="(prefers-color-scheme: dark)">
+<meta name="color-scheme" content="light dark">
+
+<!-- TODO 上线前把 canonical / og:url / og:image 换成真实域名与绝对地址 -->
+<link rel="canonical" href="https://example.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Wishlo">
+<meta property="og:title" content="Wishlo — Notepad, Sticky Notes &amp; Checklists">
+<meta property="og:description" content="Notes, checklists, reminders, color tags, calendar view, password lock and Drive backup — all in one Android notepad.">
+<meta property="og:image" content="https://example.com/assets/app-icon.png">
+<meta name="twitter:card" content="summary">
+
+<link rel="icon" type="image/png" href="assets/app-icon.png">
+<link rel="apple-touch-icon" href="assets/app-icon.png">
+<link rel="stylesheet" href="assets/styles.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Wishlo",
+  "applicationCategory": "ProductivityApplication",
+  "operatingSystem": "Android",
+  "description": "An Android note-taking app for notes, checklists, reminders, color notes, calendar view, password lock, home screen widgets and Google Drive backup.",
+  "featureList": "Notepad, checklists, reminders, color notes, calendar, password lock, widgets, cloud backup"
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- Lucide 图标雪片：只内联本页用到的 path，避免任何外链请求 -->
+<svg width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute">
+  <defs>
+    <symbol id="i-pen" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M13 21h8"></path>
+      <path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z"></path>
+    </symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M8 2v4"></path><path d="M16 2v4"></path>
+      <rect width="18" height="18" x="3" y="4" rx="2"></rect>
+      <path d="M3 10h18"></path><path d="M8 14h.01"></path><path d="M12 14h.01"></path>
+      <path d="M16 14h.01"></path><path d="M8 18h.01"></path><path d="M12 18h.01"></path><path d="M16 18h.01"></path>
+    </symbol>
+    <symbol id="i-bell" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M10.268 21a2 2 0 0 0 3.464 0"></path>
+      <path d="M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326"></path>
+    </symbol>
+    <symbol id="i-palette" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 22a1 1 0 0 1 0-20 10 9 0 0 1 10 9 5 5 0 0 1-5 5h-2.25a1.75 1.75 0 0 0-1.4 2.8l.3.4a1.75 1.75 0 0 1-1.4 2.8z"></path>
+      <circle cx="13.5" cy="6.5" r=".5" fill="currentColor"></circle>
+      <circle cx="17.5" cy="10.5" r=".5" fill="currentColor"></circle>
+      <circle cx="6.5" cy="12.5" r=".5" fill="currentColor"></circle>
+      <circle cx="8.5" cy="7.5" r=".5" fill="currentColor"></circle>
+    </symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <rect width="18" height="11" x="3" y="11" rx="2" ry="2"></rect>
+      <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+    </symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <rect width="7" height="7" x="3" y="3" rx="1"></rect>
+      <rect width="7" height="7" x="14" y="3" rx="1"></rect>
+      <rect width="7" height="7" x="14" y="14" rx="1"></rect>
+      <rect width="7" height="7" x="3" y="14" rx="1"></rect>
+    </symbol>
+    <symbol id="i-cloud" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 13v8"></path>
+      <path d="M4 14.899A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 2.5 8.242"></path>
+      <path d="m8 17 4-4 4 4"></path>
+    </symbol>
+    <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M20 6 9 17l-5-5"></path>
+    </symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"></path>
+      <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+    </symbol>
+  </defs>
+</svg>
+
+<header class="site-header">
+  <nav class="container site-nav" aria-label="Main">
+    <a class="brand" href="index.html">
+      <img class="brand-icon" src="assets/app-icon.png" alt="" width="36" height="36">
+      <span>Wishlo</span>
+    </a>
+    <div class="nav-links">
+      <a href="#features">Features</a>
+      <a href="privacy.html">Privacy Policy</a>
+    </div>
+  </nav>
+</header>
+
+<main id="main" class="container">
+
+  <section class="hero">
+    <div class="hero-copy">
+      <h1>Wishlo</h1>
+      <p class="hero-sub">Notepad, Sticky Notes &amp; Checklists</p>
+      <p class="hero-lead"><strong>Purpose:</strong> Wishlo is an Android note-taking app that lets you write notes, checklists, to-do lists and reminders, organize them by color and calendar, protect them with a password, and optionally back them up to your own Google Drive.</p>
+      <p>Wishlo is a feature-rich note-taking application. Whether you use it to write notes, reminders, emails, messages, shopping lists, or to-do items, Wishlo provides a quick and easy editing experience. With a variety of editing styles, your thoughts can be fully expressed and saved in your diary.</p>
+      <p>Record your inspiration and good ideas anytime, anywhere. Travel and shopping lists are not to be missed — every note you make is automatically saved.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#features">Explore features</a>
+        <a class="btn btn-outline" href="privacy.html">Privacy Policy</a>
+        <!-- TODO 上架后取消注释并填入真实包名
+        <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=YOUR_PACKAGE">Get it on Google Play</a>
+        -->
+      </div>
+    </div>
+    <img class="app-icon" src="assets/app-icon.png" alt="Wishlo app icon" width="160" height="160" fetchpriority="high">
+  </section>
+
+  <section class="muted-panel" aria-labelledby="why-title">
+    <h2 id="why-title">Looking for a simple, easy-to-use notepad?</h2>
+    <ul>
+      <li>Do you want a simple and easy-to-use notepad to quickly take notes?</li>
+      <li>Are you looking for a convenient memo app to create to-do lists and shopping lists with reminder functions?</li>
+    </ul>
+    <p>The free note-taking, journaling, and reminder app Wishlo can meet all your needs. Choose different colored backgrounds, categorize notes by color, and use widgets, intelligent reminders, and password lock — taking notes is as direct and convenient as using pen and paper.</p>
+  </section>
+
+  <section class="section" id="features" data-anchor aria-labelledby="features-title">
+    <h2 id="features-title">Everything you need to stay organized</h2>
+    <ul class="feature-grid">
+      <li class="feature-card">
+        <svg class="icon" aria-hidden="true"><use href="#i-pen"></use></svg>
+        <h3>Quick notes, auto-saved</h3>
+        <p>Take class notes, meeting minutes, memos, to-do and shopping lists anytime, anywhere. Every note is saved automatically while you type, and can be checked, archived, edited, deleted or shared.</p>
+      </li>
+      <li class="feature-card">
+        <svg class="icon" aria-hidden="true"><use href="#i-calendar"></use></svg>
+        <h3>Notes in your calendar</h3>
+        <p>Add notes, memos and to-do lists to your calendar for easy viewing and organization, and stay on top of your schedule with ease.</p>
+      </li>
+      <li class="feature-card">
+        <svg class="icon" aria-hidden="true"><use href="#i-bell"></use></svg>
+        <h3>Reminders on time</h3>
+        <p>Set reminders for your notes and Wishlo will notify you on time, so you never miss anything important.</p>
+      </li>
+      <li class="feature-card">
+        <svg class="icon" aria-hidden="true"><use href="#i-palette"></use></svg>
+        <h3>Color notes</h3>
+        <p>Record notes with different colored backgrounds, then categorize and filter them by color for faster retrieval.</p>
+      </li>
+      <li class="feature-card">
+        <svg class="icon" aria-hidden="true"><use href="#i-lock"></use></svg>
+        <h3>Password protection</h3>
+        <p>Set a password for your notes and sticky notes to keep your private thoughts fully protected.</p>
+      </li>
+      <li class="feature-card">
+        <svg class="icon" aria-hidden="true"><use href="#i-grid"></use></svg>
+        <h3>Home screen widgets</h3>
+        <p>Add sticky note widgets to your home screen for quick access to your notes right from the desktop.</p>
+      </li>
+      <li class="feature-card">
+        <svg class="icon" aria-hidden="true"><use href="#i-cloud"></use></svg>
+        <h3>Backup &amp; restore</h3>
+        <p>Back up all your notes and to-do lists to the cloud, so you never have to worry about losing them.</p>
+      </li>
+    </ul>
+  </section>
+
+  <section class="section" aria-labelledby="more-title">
+    <h2 id="more-title">Features</h2>
+    <ul class="checklist">
+      <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span>A powerful notepad / notebook / memo / sticky note app</span></li>
+      <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span>Create class notes, reading notes, text notes and more</span></li>
+      <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span>Pin important sticky notes and view them through the widget</span></li>
+      <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span>Quickly manage notes and schedule in calendar mode</span></li>
+      <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span>Share via WeChat, email, Twitter, SMS, etc.</span></li>
+      <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span>Color backgrounds and color-based note management</span></li>
+      <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span>Display notes in list, grid or detail mode</span></li>
+      <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span>Quickly find notes by time and color</span></li>
+      <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span>Efficiently complete tasks (GTD: Get Things Done)</span></li>
+      <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span>Notification bar reminders</span></li>
+    </ul>
+  </section>
+
+  <section class="muted-panel" id="google-data" data-anchor aria-labelledby="google-title">
+    <h2 id="google-title">How Wishlo uses Google data</h2>
+    <p class="panel-lead">Wishlo uses Google Sign-In and the Google Drive API for one optional feature only: <strong>backing up and syncing your notes to your own Google Drive</strong>. No account or login is needed to use the app or to read this website.</p>
+    <ul class="checklist">
+      <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span>Scopes: <code>email</code>, <code>profile</code> and <code>drive.appdata</code> — access is limited to the app's own hidden backup folder. Your other Drive files are never accessed.</span></li>
+      <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span>Your notes go directly between your device and Google Drive. The developer has no server and never receives, sells or shares your Google user data.</span></li>
+      <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span>You can sign out, delete backups, or revoke access at any time at <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">myaccount.google.com/permissions</a>.</span></li>
+    </ul>
+    <p>Full details are in our <a href="privacy.html">Privacy Policy</a>.</p>
+  </section>
+
+  <section class="bordered-panel" aria-labelledby="ncii-title">
+    <h2 id="ncii-title">No AI image generation — NCII prohibited</h2>
+    <p class="panel-lead">Wishlo is a text-based productivity and note-taking tool. It does not contain or use any AI models, image-generation or deep-learning features, and it does not use Google APIs for AI NCII (AI-generated Non-Consensual Intimate Imagery) or for any sexually explicit, abusive or malicious content.</p>
+  </section>
+
+  <section class="final-cta" aria-labelledby="cta-title">
+    <h2 id="cta-title">Want a relaxed and efficient note-taking experience?</h2>
+    <p>Come and try Wishlo — your portable sticky notes and little helper for note-taking. Your feedback and suggestions are welcome!</p>
+    <!-- TODO 把 mailto 换成真实联系邮箱 -->
+    <a class="btn btn-primary" href="mailto:hello@example.com">
+      <svg class="icon" style="width:1rem;height:1rem" aria-hidden="true"><use href="#i-mail"></use></svg>
+      Contact the developer
+    </a>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <span>&copy; 2026 Li Ming. All rights reserved.</span>
+    <a href="privacy.html">Privacy Policy</a>
+  </div>
+</footer>
+</body>
+</html>
