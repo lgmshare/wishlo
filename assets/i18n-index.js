@@ -64,9 +64,9 @@ window.WISHLO_I18N.en = {
 
   'gdata.title': 'How Wishlo uses Google data',
   'gdata.body': 'Wishlo uses Google Sign-In and the Google Drive API for one optional feature only: backing up and syncing your notes to your own Google Drive. No account or login is needed to use the app.',
-  'gdata.b1': 'Scopes: email, profile and drive.appdata — access is strictly limited to the app\'s own hidden backup folder. Your other Drive files are never accessed.',
+  'gdata.b1': 'Scopes: <code>email</code>, <code>profile</code> and <code>drive.appdata</code> — access is strictly limited to the app\'s own hidden backup folder. Your other Drive files are never accessed.',
   'gdata.b2': 'Direct transfer: Backup files travel directly between your device and Google Drive. The developer has no server and never receives, sells or shares your Google user data.',
-  'gdata.b3': 'You remain in full control: You can sign out, delete backups, or revoke access at any time at myaccount.google.com/permissions.',
+  'gdata.b3': 'You remain in full control: You can sign out, delete backups, or revoke access at any time at <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">myaccount.google.com/permissions</a>.',
 
   'ncii.title': 'No AI image generation — NCII prohibited',
   'ncii.body': 'Wishlo is a text-based productivity and note-taking tool. It does not contain or use any AI models, image-generation or deep-learning features, and it does not use Google APIs for AI NCII (AI-generated Non-Consensual Intimate Imagery) or for any sexually explicit, abusive or malicious content.',
@@ -147,9 +147,9 @@ window.WISHLO_I18N['zh-CN'] = {
 
   'gdata.title': 'Google 数据使用说明',
   'gdata.body': '星愿笔记仅在一个可选功能中使用 Google 登录与 Google Drive API：将你的笔记备份与同步至你自己个人的 Google Drive 网盘。使用本应用无需强制登录或注册账号。',
-  'gdata.b1': '权限范围：email、profile 与 drive.appdata —— 访问严格限制在应用自身的隐藏备份文件夹内，绝不接触你网盘中的其他文件。',
+  'gdata.b1': '权限范围：<code>email</code>、<code>profile</code> 与 <code>drive.appdata</code> —— 访问严格限制在应用自身的隐藏备份文件夹内，绝不接触你网盘中的其他文件。',
   'gdata.b2': '直连传输：备份文件直接在你的设备与 Google Drive 之间传输。开发者没有服务器，绝不接收、出售或共享你的 Google 用户数据。',
-  'gdata.b3': '掌控权在你手上：你可以随时在应用内退出登录、删除备份，或在 myaccount.google.com/permissions 撤销授权。',
+  'gdata.b3': '掌控权在你手上：你可以随时在应用内退出登录、删除备份，或在 <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">myaccount.google.com/permissions</a> 撤销授权。',
 
   'ncii.title': '无 AI 图像生成 —— 严禁 NCII 内容',
   'ncii.body': '星愿笔记是一款纯文字效率与笔记工具。应用内不包含或使用任何 AI 模型、图像生成或深度学习功能，也不将 Google API 用于 AI NCII（AI 生成的非自愿亲密图像）或任何包含显式色情、虐待及恶意内容。',
@@ -230,9 +230,9 @@ window.WISHLO_I18N['zh-TW'] = {
 
   'gdata.title': 'Google 資料使用說明',
   'gdata.body': '星願筆記僅在一個可選功能中使用 Google 登入與 Google Drive API：將你的筆記備份與同步至你自己個人的 Google Drive 雲端硬碟。使用本應用程式無需強制登入或註冊帳號。',
-  'gdata.b1': '權限範圍：email、profile 與 drive.appdata —— 存取嚴格限制在應用程式自身的隱藏備份資料夾內，絕不接觸你雲端硬碟中的其他檔案。',
+  'gdata.b1': '權限範圍：<code>email</code>、<code>profile</code> 與 <code>drive.appdata</code> —— 存取嚴格限制在應用程式自身的隱藏備份資料夾內，絕不接觸你雲端硬碟中的其他檔案。',
   'gdata.b2': '直連傳輸：備份檔案直接在你的裝置與 Google Drive 之間傳輸。開發者沒有伺服器，絕不接收、出售或分享你的 Google 使用者資料。',
-  'gdata.b3': '掌控權在你手上：你可以隨時在應用程式內登出、刪除備份，或在 myaccount.google.com/permissions 撤銷授權。',
+  'gdata.b3': '掌控權在你手上：你可以隨時在應用程式內登出、刪除備份，或在 <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">myaccount.google.com/permissions</a> 撤銷授權。',
 
   'ncii.title': '無 AI 影像生成 —— 嚴禁 NCII 內容',
   'ncii.body': '星願筆記是一款純文字效率與筆記工具。應用程式內不包含或使用任何 AI 模型、影像生成或深度學習功能，也不將 Google API 用於 AI NCII（AI 生成的非自願親密影像）或任何包含顯式色情、虐待及惡意內容。',
