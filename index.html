@@ -10,6 +10,12 @@
 <meta name="color-scheme" content="light dark">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://inotespro.top/wishlo/">
+<link rel="icon" href="./assets/logo.png" type="image/png" sizes="346x346">
+<link rel="apple-touch-icon" href="./assets/logo.png">
+<link rel="alternate" hreflang="en" href="https://inotespro.top/wishlo/">
+<link rel="alternate" hreflang="zh-CN" href="https://inotespro.top/wishlo/?lang=zh-CN">
+<link rel="alternate" hreflang="zh-TW" href="https://inotespro.top/wishlo/?lang=zh-TW">
+<link rel="alternate" hreflang="x-default" href="https://inotespro.top/wishlo/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Wishlo">
 <meta property="og:title" content="Wishlo - Cozy Journal, Wishlist, Checklists &amp; Color Notes">
@@ -18,6 +24,17 @@
 <meta property="og:locale" content="en_US">
 <meta property="og:locale:alternate" content="zh_CN">
 <meta property="og:locale:alternate" content="zh_TW">
+<meta property="og:image" content="https://inotespro.top/wishlo/assets/logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="346">
+<meta property="og:image:height" content="346">
+<meta property="og:image:alt" content="Wishlo app icon: a golden star folded out of a paper note on a mint-green background">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Wishlo - Cozy Journal, Wishlist, Checklists &amp; Color Notes">
+<meta name="twitter:description" content="A warm paper-feel notepad for Android: notes, checklists, calendar view, password lock, widgets, and optional Google Drive backup. Local-first &amp; ad-free.">
+<meta name="twitter:image" content="https://inotespro.top/wishlo/assets/logo.png">
+<meta name="twitter:image:alt" content="Wishlo app icon: a golden star folded out of a paper note on a mint-green background">
+<link rel="preload" as="image" href="./assets/logo.png" fetchpriority="high">
 <link rel="stylesheet" href="./assets/cozy.css">
 
 <script type="application/ld+json">
@@ -27,6 +44,9 @@
   "name": "Wishlo",
   "applicationCategory": "ProductivityApplication",
   "operatingSystem": "Android",
+  "url": "https://inotespro.top/wishlo/",
+  "image": "https://inotespro.top/wishlo/assets/logo.png",
+  "inLanguage": ["en", "zh-CN", "zh-TW"],
   "description": "An Android note-taking app for notes, checklists, wishlist timeline, calendar view, password lock, home screen widgets, mood tracking, and Google Drive backup.",
   "featureList": "Notepad, checklists, wishlist timeline, calendar, color notes, password lock, widgets, mood wall, cloud backup"
 }
@@ -38,7 +58,7 @@
 <header class="site-head">
   <div class="wrap">
     <a class="brand" href="./index.html">
-      <span class="spark" aria-hidden="true">&#10022;</span>
+      <img class="brand-logo" src="./assets/logo.png" alt="" width="32" height="32" decoding="async">
       <span>Wishlo</span>
       <span class="cn">&#26143;&#24895;&#31508;&#35760;</span>
     </a>
@@ -77,7 +97,7 @@
       </div>
       <div class="hero-art" aria-hidden="true">
         <span class="tape"></span>
-        <span class="star">&#10022;</span>
+        <img class="hero-logo" src="./assets/logo.png" alt="" width="346" height="346" decoding="async" fetchpriority="high">
         <span class="art-words" data-t="hero.art.words">reflect - wish - grow</span>
       </div>
     </section>
@@ -239,7 +259,7 @@
   <div class="wrap">
     <div class="foot-grid">
       <div>
-        <p class="brand"><span class="spark" aria-hidden="true">&#10022;</span><span>Wishlo</span></p>
+        <p class="brand"><img class="brand-logo" src="./assets/logo.png" alt="" width="26" height="26" loading="lazy" decoding="async"><span>Wishlo</span></p>
         <p style="margin-top:.6rem;color:var(--muted);font-size:.9375rem" data-t="hero.slogan">Reflect on today. Illuminate your wishes.</p>
         <p id="store" class="store-note" style="margin-top:1rem">
           <span aria-hidden="true">&#10022;</span>
@@ -278,8 +298,8 @@
   </div>
 </footer>
 
-<script src="./assets/contact.js"></script>
-<script src="./assets/i18n-index.js"></script>
-<script src="./assets/lang.js"></script>
+<script src="./assets/contact.js" defer></script>
+<script src="./assets/i18n-index.js" defer></script>
+<script src="./assets/lang.js" defer></script>
 </body>
 </html>
